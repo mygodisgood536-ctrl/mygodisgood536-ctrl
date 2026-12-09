@@ -20,4 +20,3 @@ Ikirun, Osun, Nigeria
 
 - Website: [qatavel.name.ng](https://qatavel.name.ng/)
 - LinkedIn: [Cornelius Adedeji Victor](https://www.linkedin.com/in/corneliusadedejivictor/)
-- Threads: [@corneliusvictor.tech](https://www.threads.com/@corneliusvictor.tech)
