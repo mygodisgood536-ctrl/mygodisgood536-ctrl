@@ -1,22 +1,13 @@
 # Cornelius Adedeji Victor
 
-Full stack developer and digital authority specialist at Qatavel Tech. Four years of experience building websites, ecommerce stores and custom web apps, and growing Google and AI search visibility.
+Digital Presence & AI Visibility Strategist at Qatavel Tech.
 
-I help businesses build a stronger online presence through well-built websites and practical digital authority work, so they are easier to find, trust and choose online.
+I provide Personal & Brand Online Presence Management for professionals and businesses: digital identity and brand discovery, brand positioning, authoritative website design and development, SEO, entity SEO and Knowledge Graph work, structured data, GEO and AI search optimisation, AEO, social and directory profile optimisation, digital PR and authority building, online reputation management, local search and Google Business Profile management, and analytics, reporting and ongoing management.
 
-## Services
+Four years of experience from February 2023. Website building is part of the service when a client needs a strong online home.
 
-- Website design and development
-- Website redesign
-- Ecommerce stores
-- Custom web apps
-- Digital authority and visibility — growing Google and AI search visibility
+Skills: digital identity audits, brand positioning, personal branding, SEO, entity SEO, structured data, GEO, AEO, website design, full stack development, JavaScript, TypeScript, React, Next.js, WordPress, WooCommerce, Google Business Profile, online reputation management, digital PR, content writing, visibility reporting.
 
-## Location
-
-Ikirun, Osun, Nigeria
-
-## Connect
-
-- Website: [qatavel.name.ng](https://qatavel.name.ng/)
-- LinkedIn: [Cornelius Adedeji Victor](https://www.linkedin.com/in/corneliusadedejivictor/)
+Website: https://qatavel.name.ng/
+Email: hello@qatavel.name.ng
+LinkedIn: https://www.linkedin.com/in/corneliusadedejivictor/
